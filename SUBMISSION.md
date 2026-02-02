@@ -255,9 +255,7 @@ uv run ai-content video \
 
 ## 6. Links
 
-* **GitHub Repository:** (link to this repo)
-* **YouTube (Unlisted):** (link to explanation or screen recording)
-
+* **GitHub Repository:** (https://github.com/Meseretbolled/trp1-ai-artist.git)
+* **YouTube (Unlisted):** N/A
 ---
 
-**End of Submission**
